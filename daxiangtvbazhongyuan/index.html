@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大象TV_河南大象TV高清直播_大象TV节目与矩阵融媒</title>
+<meta name="description" content="大象TV是河南广电旗下视频品牌，汇聚大象TV高清直播、河南新闻、文化纪实、融媒体节目与地方频道，随时随地看中原精彩。">
+<meta name="keywords" content="大象TV,河南大象TV,大象TV直播,大象TV节目,大象TV融媒">
+<meta name="theme-color" content="#0f2e5b">
+<meta property="og:title" content="大象TV_河南大象TV高清直播_大象TV节目与矩阵融媒">
+<meta property="og:description" content="大象TV是河南广电旗下视频品牌，汇聚高清直播、新闻文化纪实与融媒体节目。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#0f2e5b;
+  --brand-2:#1557a8;
+  --brand-3:#2a7fe0;
+  --accent:#e8452c;
+  --accent-soft:#fdece7;
+  --ink:#14203a;
+  --muted:#5a6b8c;
+  --line:#dce5f2;
+  --bg:#f6f9fd;
+  --card:#ffffff;
+  --ok:#1b9c6f;
+  --shadow:0 8px 26px rgba(15,46,91,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1.02vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.45rem,2.6vw,2.1rem);letter-spacing:.5px}
+h3{font-size:clamp(1.08rem,1.7vw,1.32rem)}
+p{margin:0 0 1em}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+
+/* 顶部 */
+.topbar{background:linear-gradient(120deg,var(--brand),#174a86 70%,var(--brand-2));color:#fff}
+.topbar .wrap{display:flex;flex-wrap:wrap;gap:.6rem 1rem;align-items:center;justify-content:space-between;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:clamp(1.15rem,2vw,1.5rem);letter-spacing:1px}
+.logo img{width:2.4rem;height:2.4rem;border-radius:12px;object-fit:cover;box-shadow:0 4px 14px rgba(0,0,0,.25)}
+.logo small{display:block;font-weight:400;font-size:.68rem;opacity:.8;letter-spacing:2px}
+.top-meta{font-size:.8rem;opacity:.85;display:flex;gap:1rem;flex-wrap:wrap}
+.navbar{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.navbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.55rem 0}
+.nav-links{display:flex;gap:.2rem;flex-wrap:wrap;list-style:none;margin:0;padding:0}
+.nav-links a{display:block;padding:.5rem .85rem;border-radius:9px;font-size:.94rem;font-weight:600;color:var(--muted);transition:.2s}
+.nav-links a:hover,.nav-links a:focus-visible{color:var(--brand-2);background:#eaf2fd;outline:none}
+.nav-links a[aria-current="true"]{color:#fff;background:var(--brand-2)}
+.nav-tools{display:flex;align-items:center;gap:.5rem}
+.search{position:relative;display:flex}
+.search input{width:min(220px,46vw);padding:.5rem .8rem;border:1px solid var(--line);border-radius:10px;background:#fff;font-size:.88rem;color:var(--ink)}
+.search input:focus{outline:2px solid var(--brand-3);outline-offset:1px;border-color:var(--brand-3)}
+.menu-btn{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .7rem;font-size:1.1rem;line-height:1}
+
+/* 主视觉 */
+.hero{position:relative;color:#fff;background:linear-gradient(140deg,#0b2445,#123f77 55%,#1d6bc0);overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(600px 380px at 82% 10%,rgba(42,127,224,.55),transparent 70%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;padding:clamp(2rem,5vw,3.6rem) 0}
+.hero h1{font-size:clamp(1.9rem,4.2vw,3.1rem);margin-bottom:.5em}
+.hero h1 span{color:#ffd15c}
+.hero p{font-size:clamp(.95rem,1.35vw,1.12rem);color:#dce9fb;max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none}
+.hero-tags li{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);padding:.28rem .8rem;border-radius:99px;font-size:.82rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{display:inline-flex;align-items:center;gap:.45rem;padding:.72rem 1.35rem;border-radius:12px;font-weight:700;font-size:.95rem;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(232,69,44,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(232,69,44,.45)}
+.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-ghost:hover{background:rgba(255,255,255,.16);transform:translateY(-2px)}
+.hero-figure{position:relative;border-radius:18px;overflow:hidden;box-shadow:0 20px 50px rgba(4,18,40,.5);border:1px solid rgba(255,255,255,.22)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{position:absolute;left:0;right:0;bottom:0;padding:.9rem 1rem;font-size:.85rem;background:linear-gradient(transparent,rgba(4,18,40,.86))}
+.live-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#ff4a34;margin-right:.4rem;animation:pulse 1.4s infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.35;transform:scale(.7)}}
+
+/* 通用 section */
+section{padding:clamp(2.2rem,5vw,3.6rem) 0}
+.section-head{max-width:46em;margin-bottom:1.6rem}
+.section-head .eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--brand-2);background:#e8f1fd;padding:.26rem .7rem;border-radius:99px;margin-bottom:.7rem}
+.section-head p{color:var(--muted);margin:0}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:1.1rem 1.2rem;box-shadow:var(--shadow)}
+.stat b{display:block;font-size:clamp(1.4rem,2.6vw,2rem);color:var(--brand-2);line-height:1.2}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+/* 节目卡片 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem}
+.filter-btn{padding:.42rem 1rem;border-radius:99px;border:1px solid var(--line);background:#fff;color:var(--muted);font-size:.86rem;font-weight:600;transition:.2s}
+.filter-btn:hover{border-color:var(--brand-3);color:var(--brand-2)}
+.filter-btn[aria-pressed="true"]{background:var(--brand-2);border-color:var(--brand-2);color:#fff}
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.3rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s,border-color .2s}
+.card:hover{transform:translateY(-5px);box-shadow:0 16px 34px rgba(15,46,91,.14);border-color:#bcd6f5}
+.card .thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#0e2a4f}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .tag{position:absolute;top:.7rem;left:.7rem;background:rgba(232,69,44,.94);color:#fff;font-size:.72rem;font-weight:700;padding:.18rem .6rem;border-radius:8px}
+.card .body{padding:1rem 1.1rem 1.15rem;flex:1;display:flex;flex-direction:column;gap:.5rem}
+.card h3{margin:0;font-size:1.05rem}
+.card p{margin:0;font-size:.9rem;color:var(--muted);flex:1}
+.card .meta{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:var(--muted);margin-top:.3rem}
+.like-btn{border:1px solid var(--line);background:#fff;border-radius:99px;padding:.24rem .7rem;font-size:.8rem;color:var(--muted);display:inline-flex;gap:.3rem;align-items:center;transition:.2s}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent);font-weight:700}
+.empty-note{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem;border:1px dashed var(--line);border-radius:16px}
+
+/* 图文交错 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split .media{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line)}
+.split .media img{aspect-ratio:5/4;object-fit:cover;width:100%}
+.split ul{padding-left:1.1rem;margin:0 0 1em}
+.split li{margin-bottom:.45em;color:#33425f}
+.badge-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+.badge{background:#fff;border:1px solid var(--line);border-radius:12px;padding:.5rem .9rem;font-size:.84rem;font-weight:600;color:var(--brand-2);box-shadow:var(--shadow)}
+
+/* 资讯列表 */
+.news{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.news-item{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--brand-3);border-radius:14px;padding:1.05rem 1.15rem;transition:.2s}
+.news-item:hover{border-left-color:var(--accent);box-shadow:var(--shadow)}
+.news-item time{font-size:.78rem;color:var(--muted);letter-spacing:.5px}
+.news-item h3{font-size:1rem;margin:.4rem 0 .45rem}
+.news-item p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* 时间线 */
+.timeline{position:relative;padding-left:1.6rem;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-3),#cfe0f7)}
+.timeline li{position:relative;padding:0 0 1.3rem .6rem}
+.timeline li::before{content:"";position:absolute;left:-1.28rem;top:.55rem;width:.72rem;height:.72rem;border-radius:50%;background:#fff;border:3px solid var(--brand-3)}
+.timeline h3{font-size:1rem;margin:0 0 .25rem}
+.timeline p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 1.1rem;transition:.2s}
+.faq details[open]{border-color:#bcd6f5;box-shadow:var(--shadow)}
+.faq summary{cursor:pointer;list-style:none;font-weight:700;padding:.95rem 0;display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:.98rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.25rem;color:var(--brand-3);font-weight:700;transition:transform .2s}
+.faq details[open] summary::after{content:"−";transform:rotate(180deg)}
+.faq .ans{padding:0 0 1rem;font-size:.92rem;color:var(--muted);border-top:1px solid var(--line);margin-top:-.1rem;padding-top:.85rem}
+
+/* CTA */
+.cta{background:linear-gradient(135deg,var(--brand),#1b62b6);color:#fff;border-radius:22px;padding:clamp(1.8rem,4vw,2.8rem);display:grid;grid-template-columns:1.4fr .6fr;gap:1.6rem;align-items:center}
+.cta h2{color:#fff;margin-bottom:.4em}
+.cta p{color:#d7e6fa;margin:0}
+.cta-actions{display:flex;flex-direction:column;gap:.6rem}
+.cta-actions .btn{justify-content:center}
+
+/* 页脚 */
+footer{background:#0c1f3c;color:#c6d6ee;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:1.6rem}
+footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem;font-size:.88rem}
+footer a:hover{color:#8fc2ff}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;font-size:.8rem;display:flex;flex-wrap:wrap;gap:.6rem 1.2rem;justify-content:space-between;color:#93a8c6}
+
+/* 浮动工具 */
+.float-tools{position:fixed;right:clamp(.6rem,2vw,1.4rem);bottom:clamp(.8rem,3vw,1.8rem);display:flex;flex-direction:column;gap:.55rem;z-index:50}
+.float-tools button{width:2.9rem;height:2.9rem;border-radius:14px;border:1px solid var(--line);background:#fff;color:var(--brand-2);font-size:1.05rem;box-shadow:var(--shadow);display:grid;place-items:center;transition:.2s}
+.float-tools button:hover{background:var(--brand-2);color:#fff;transform:translateY(-3px)}
+#toTop{opacity:0;pointer-events:none;transition:.25s}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* Toast & Modal */
+.toast{position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:12px;font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:80;box-shadow:0 12px 30px rgba(0,0,0,.28)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{position:fixed;inset:0;background:rgba(10,22,42,.6);display:grid;place-items:center;padding:1.2rem;opacity:0;pointer-events:none;transition:.25s;z-index:90}
+.modal.show{opacity:1;pointer-events:auto}
+.modal-box{background:#fff;border-radius:18px;padding:1.6rem;width:min(520px,92vw);max-height:86vh;overflow:auto;box-shadow:0 24px 60px rgba(0,0,0,.35);transform:translateY(14px);transition:.25s}
+.modal.show .modal-box{transform:translateY(0)}
+.modal-box h3{margin-bottom:.5rem}
+.modal-box label{display:block;font-size:.85rem;color:var(--muted);margin:.7rem 0 .25rem}
+.modal-box input,.modal-box textarea,.modal-box select{width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;font-family:inherit;font-size:.9rem;color:var(--ink);background:#fbfdff}
+.modal-box input:focus,.modal-box textarea:focus,.modal-box select:focus{outline:2px solid var(--brand-3);outline-offset:1px}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem;flex-wrap:wrap}
+.btn-light{border:1px solid var(--line);background:#fff;color:var(--muted)}
+.btn-solid{background:var(--brand-2);color:#fff}
+.btn-solid:hover{background:var(--brand)}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero .wrap{grid-template-columns:1fr;gap:1.6rem}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .cta{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:block}
+  .nav-links{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;background:#fff;border-bottom:1px solid var(--line);padding:.5rem;box-shadow:0 14px 26px rgba(15,46,91,.12)}
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.7rem .9rem}
+  .navbar .wrap{position:relative}
+  .top-meta{display:none}
+  .stats{grid-template-columns:1fr 1fr;gap:.7rem}
+  .stat{padding:.9rem 1rem}
+  .foot-grid{grid-template-columns:1fr;gap:1.2rem}
+  .search input{width:min(150px,42vw)}
+  .float-tools button{width:2.6rem;height:2.6rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"大象TV",
+  "alternateName":"河南大象TV",
+  "description":"大象TV是河南广电旗下视频品牌，提供高清直播、新闻资讯、文化纪实与融媒体节目。",
+  "url":"https://www.daxiangtv.example/",
+  "logo":"https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=200&q=80",
+  "sameAs":["https://www.daxiangtv.example/live"]
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header>
+  <div class="topbar">
+    <div class="wrap">
+      <div class="logo">
+        <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=200&q=80" alt="大象TV品牌标识，深蓝底上的大象轮廓图形" width="120" height="120" loading="lazy">
+        <span>大象TV<small>中原视频 · 融媒矩阵</small></span>
+      </div>
+      <div class="top-meta">
+        <span>24小时高清直播</span>
+        <span>河南卫视同步信号</span>
+        <span>2026年12月3日</span>
+      </div>
+    </div>
+  </div>
+
+  <nav class="navbar" aria-label="主导航">
+    <div class="wrap">
+      <button class="menu-btn" id="menuBtn" aria-label="展开或收起导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#channels">直播频道</a></li>
+        <li><a href="#programs">节目矩阵</a></li>
+        <li><a href="#culture">文化纪实</a></li>
+        <li><a href="#milestones">发展历程</a></li>
+        <li><a href="#news">大象动态</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+      <div class="nav-tools">
+        <div class="search">
+          <input type="search" id="searchInput" placeholder="搜索节目 / 频道" aria-label="搜索大象TV节目或频道">
+        </div>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- 主视觉 -->
+  <section class="hero">
+    <div class="wrap">
+      <div>
+        <h1>大象TV：把中原的故事讲给<span>每一个屏幕</span></h1>
+        <p>大象TV是河南广电打造的融媒视频品牌，以高清直播为入口，把新闻现场、文化纪实、生活服务与体育赛事装进同一块屏幕。打开大象TV，你能看到黄河岸边的清晨、郑州街头的烟火，也能看到一场政策发布会的全程直播。</p>
+        <ul class="hero-tags">
+          <li>大象TV高清直播</li>
+          <li>河南新闻现场</li>
+          <li>文化纪录片</li>
+          <li>融媒短视频</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#channels">进入直播频道</a>
+          <a class="btn btn-ghost" href="#programs">浏览节目矩阵</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=900&q=80" alt="大象TV演播室内景，导播台与多路信号监视器同时工作" loading="eager" width="900" height="675">
+        <figcaption><span class="live-dot" aria-hidden="true"></span>大象TV演播室 24 小时值守，多路信号同步调度</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 数据 -->
+  <section aria-labelledby="statsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">品牌数据</span>
+        <h2 id="statsTitle">大象TV的平台规模与信号能力</h2>
+        <p>从一个地方频道到跨屏矩阵，大象TV在内容供给与传输质量上持续加码，让每一次打开都有清晰稳定的画面。</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>6 路</b><span>大象TV高清直播信号源</span></div>
+        <div class="stat"><b>28 档</b><span>在播自办栏目与专题</span></div>
+        <div class="stat"><b>24 小时</b><span>新闻资讯不间断更新</span></div>
+        <div class="stat"><b>1080P</b><span>全链路高清播出标准</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 直播频道 -->
+  <section id="channels" aria-labelledby="chTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">直播频道</span>
+        <h2 id="chTitle">在同一个入口，收下全部大象TV频道</h2>
+        <p>多路直播按内容类型分区，频道之间可以一键切换。每个通道都保留回看入口，错过的画面不必再等重播。</p>
+      </div>
+      <div class="grid-cards">
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?auto=format&fit=crop&w=700&q=80" alt="大象TV新闻演播室，主播台后方是多屏播控墙" loading="lazy" width="700" height="437"><span class="tag">直播中</span></div>
+          <div class="body">
+            <h3>大象TV综合频道</h3>
+            <p>主频信号，覆盖时政、民生与晚间重点栏目，每晚十九点档固定播出，是了解河南当日大事的第一入口。</p>
+            <div class="meta"><span>高清 · 1080P</span><button class="like-btn" data-like="12"><span aria-hidden="true">♥</span><span class="num">12</span></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?auto=format&fit=crop&w=700&q=80" alt="大象TV新闻记者在采访现场举着话筒提问" loading="lazy" width="700" height="437"><span class="tag">新闻</span></div>
+          <div class="body">
+            <h3>大象TV新闻频道</h3>
+            <p>突发优先、现场优先。新闻频道把镜头交给一线记者，滚动更新省市要闻、社区治理与交通路况。</p>
+            <div class="meta"><span>滚动更新</span><button class="like-btn" data-like="27"><span aria-hidden="true">♥</span><span class="num">27</span></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=80" alt="黄河河岸日出风光，远处山峦与晨雾" loading="lazy" width="700" height="437"><span class="tag">纪实</span></div>
+          <div class="body">
+            <h3>大象TV文化纪实频道</h3>
+            <p>用慢镜头与长follow拍摄黄河、古城与非遗手艺，把中原的地理肌理和人文脉络讲得可触可感。</p>
+            <div class="meta"><span>慢直播 · 纪录片</span><button class="like-btn" data-like="38"><span aria-hidden="true">♥</span><span class="num">38</span></button></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=80" alt="体育赛事现场，看台上观众为球队喝彩" loading="lazy" width="700" height="437"><span class="tag">体育</span></div>
+          <div class="body">
+            <h3>大象TV体育频道</h3>
+            <p>聚焦河南本土赛事与青少年联赛，直播之外配套技术上手动剪辑，比分回放与战术解析同步上线。</p>
+            <div class="meta"><span>赛事直播</span><button class="like-btn" data-like="19"><span aria-hidden="true">♥</span><span class="num">19</span></button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 节目矩阵 -->
+  <section id="programs" aria-labelledby="progTitle" style="background:#eef4fc">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">节目矩阵</span>
+        <h2 id="progTitle">筛选你想看的大象TV栏目</h2>
+        <p>按内容标签快速定位，列表会随输入即时过滤。找不到合适的栏目，可以在搜索框里试试更短的关键词。</p>
+      </div>
+      <div class="filters" role="group" aria-label="节目分类筛选">
+        <button class="filter-btn" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" data-filter="news" aria-pressed="false">新闻</button>
+        <button class="filter-btn" data-filter="culture" aria-pressed="false">文化</button>
+        <button class="filter-btn" data-filter="life" aria-pressed="false">生活</button>
+        <button class="filter-btn" data-filter="sports" aria-pressed="false">体育</button>
+      </div>
+      <div class="grid-cards" id="programGrid">
+        <article class="card" data-cat="news" data-keywords="大象TV早间新闻 早新闻 时政 民生">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=700&q=80" alt="大象TV早间新闻节目主播在演播室播报资讯" loading="lazy" width="700" height="437"></div>
+          <div class="body">
+            <h3>大象TV早间新闻</h3>
+            <p>七点准时开播的四十分钟资讯带，以简明口播加现场连线的方式，把昨日夜间到清晨的要闻一次讲清。</p>
+            <div class="meta"><span>每日 07:00</span><button class="like-btn" data-like="41"><span aria-hidden="true">♥</span><span class="num">41</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="culture" data-keywords="大河之上 大象TV纪录片 黄河 文化">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1439853949127-fa647821eba0?auto=format&fit=crop&w=700&q=80" alt="大象TV纪录片大河之上拍摄的黄河曲流与堤岸" loading="lazy" width="700" height="437"></div>
+          <div class="body">
+            <h3>纪录片《大河之上》</h3>
+            <p>十集篇幅跟随黄河两岸的村落、渡口与灌溉渠，记录人与水在几十年里互相塑造的关系。</p>
+            <div class="meta"><span>每周一 21:30</span><button class="like-btn" data-like="56"><span aria-hidden="true">♥</span><span class="num">56</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="life" data-keywords="夜市 郑州 美食 大象TV生活">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=700&q=80" alt="大象TV生活栏目拍摄的郑州夜市小吃摊位" loading="lazy" width="700" height="437"></div>
+          <div class="body">
+            <h3>《街角烟火》</h3>
+            <p>走进城市早市与夜市，跟摊主聊一天的准备与收摊。镜头不追奇观，只把普通人的手艺拍得实在。</p>
+            <div class="meta"><span>每周三 20:00</span><button class="like-btn" data-like="33"><span aria-hidden="true">♥</span><span class="num">33</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="news" data-keywords="问政 大象TV访谈 民生 政策">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=80" alt="大象TV问政节目录制现场，嘉宾与主持人围桌讨论" loading="lazy" width="700" height="437"></div>
+          <div class="body">
+            <h3>《问政现场》</h3>
+            <p>把部门负责人请进演播室，现场回应群众提出的具体问题，会后跟进办理结果并回访。</p>
+            <div class="meta"><span>每周日 19:35</span><button class="like-btn" data-like="48"><span aria-hidden="true">♥</span><span class="num">48</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="culture" data-keywords="非遗 手艺 大象TV文化 匠心">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=700&q=80" alt="大象TV文化节目拍摄的非遗手艺人制作陶器过程" loading="lazy" width="700" height="437"></div>
+          <div class="body">
+            <h3>《手上春秋》</h3>
+            <p>以器具为线索，记录钧瓷、怀梆、朱仙镇木版年画等门类的传承人，把工序拆解到每一个手势。</p>
+            <div class="meta"><span>每周五 22:00</span><button class="like-btn" data-like="62"><span aria-hidden="true">♥</span><span class="num">62</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="life" data-keywords="健康 大象TV生活 医生 科普">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=700&q=80" alt="大象TV健康科普节目中的医生与听众交流" loading="lazy" width="700" height="437"></div>
+          <div class="body">
+            <h3>《家门口的医生》</h3>
+            <p>社区医院的常见病解答，用听得懂的话讲清用药与复查，节目同步开放留言，由值班医生挑选回复。</p>
+            <div class="meta"><span>每周四 18:30</span><button class="like-btn" data-like="25"><span aria-hidden="true">♥</span><span class="num">25</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="sports" data-keywords="校园足球 大象TV体育 联赛 青少年">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1552667466-07770ae110d0?auto=format&fit=crop&w=700&q=80" alt="大象TV体育频道直播的青少年足球比赛，球员带球突破" loading="lazy" width="700" height="437"></div>
+          <div class="body">
+            <h3>《校园绿茵》</h3>
+            <p>覆盖省内青少年足球联赛，每轮挑选两场直播，配一档十五分钟集锦和球员成长访谈。</p>
+            <div class="meta"><span>周末 15:00</span><button class="like-btn" data-like="15"><span aria-hidden="true">♥</span><span class="num">15</span></button></div>
+          </div>
+        </article>
+        <article class="card" data-cat="culture" data-keywords="博物馆 考古 大象TV 文化 讲解">
+          <div class="thumb"><img src="https://images.unsplash.com/photo-1566127444979-b3d2b654e3d7?auto=format&fit=crop&w=700&q=80" alt="大象TV文化节目拍摄的博物馆展柜与讲解员" loading="lazy" width="700" height="437"></div>
+          <div class="body">
+            <h3>《博物馆之夜》</h3>
+            <p>闭馆之后进馆拍摄，讲解员在空展厅里讲器物与朝代，考古队员补上发掘现场的细节。</p>
+            <div class="meta"><span>每周六 21:00</span><button class="like-btn" data-like="44"><span aria-hidden="true">♥</span><span class="num">44</span></button></div>
+          </div>
+        </article>
+        <div class="empty-note" id="emptyNote" hidden>没有匹配的大象TV节目，换个关键词再试试。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 文化纪实 图文交错 -->
+  <section id="culture" aria-labelledby="culTitle">
+    <div class="wrap">
+      <div class="split">
+        <div class="media">
+          <img src="https://images.unsplash.com/photo-1470004914212-05527e49370b?auto=format&fit=crop&w=800&q=80" alt="大象TV文化纪实片拍摄的中原古建筑屋檐与晨光" loading="lazy" width="800" height="640">
+        </div>
+        <div>
+          <span class="eyebrow">文化纪实</span>
+          <h2 id="culTitle">大象TV为何执着于拍“慢”内容</h2>
+          <p>在注意力被切得极碎的时代，大象TV仍保留一批节奏很慢的纪实栏目。我们相信，一个县城的集市、一座修了七年的桥、一位做了四十年铜器的师傅，都值得被完整记录，而不是被压缩成十几秒的片段。</p>
+          <p>慢不代表低效。大象TV纪录片团队把前期调研放在拍摄之前，平均每个选题走访八到十二个点位，与本地人同吃同住，等到人物愿意开口，才把机器架起来。这样拍出来的画面，往往比解说来得多。</p>
+          <ul>
+            <li><strong>在地拍摄：</strong>选题从河洛文化、宋韵、中原农事出发，拒绝套用城市视角。</li>
+            <li><strong>长线跟拍：</strong>单片拍摄周期普遍超过九个月，人物关系自然生长。</li>
+            <li><strong>同步科普：</strong>每部纪录片配一集知识解析，把考古与工艺术语讲明白。</li>
+          </ul>
+          <div class="badge-row">
+            <span class="badge">黄河文化</span>
+            <span class="badge">古城与考古</span>
+            <span class="badge">非遗手艺</span>
+            <span class="badge">方言与民歌</span>
+          </div>
+          <div class="hero-actions" style="margin-top:1.3rem">
+            <button class="btn btn-solid" id="copyLinkBtn">复制本页链接</button>
+            <button class="btn btn-light" id="faqJump">查看常见问题</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 发展历程 -->
+  <section id="milestones" aria-labelledby="msTitle" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">发展历程</span>
+        <h2 id="msTitle">大象TV从信号到生态的几个节点</h2>
+        <p>每一步都围绕“看得清、看得懂、看得久”三个目标展开，技术升级与内容创新交替推进。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <h3>信号整合与统一播出</h3>
+          <p>完成省级与地市信号源的集中调度，大象TV综合频道实现全链路高清播出，回看功能同步上线。</p>
+        </li>
+        <li>
+          <h3>新闻频道滚动化改版</h3>
+          <p>把新闻时段从早晚两块拆成全天滚动，突发连线设置快速通道，现场素材从拍摄到上屏的周期明显缩短。</p>
+        </li>
+        <li>
+          <h3>纪实内容品牌化</h3>
+          <p>《大河之上》《手上春秋》等栏目形成固定排播与系列化出品，大象TV纪录片开始进入学校与社区的放映场景。</p>
+        </li>
+        <li>
+          <h3>跨屏矩阵与短视频分发</h3>
+          <p>节目在直播之外同步剪辑，竖屏版本与完整版并行发布，观众可以在手机端接上电视端的进度。</p>
+        </li>
+        <li>
+          <h3>互动能力持续增强</h3>
+          <p>点赞、收藏、留言与观众提问进入节目制作流程，部分栏目根据反馈调整选题比重，《问政现场》的群众提问量逐年上升。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 动态 -->
+  <section id="news" aria-labelledby="newsTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">大象动态</span>
+        <h2 id="newsTitle">近期值得关注的大象TV资讯</h2>
+        <p>覆盖节目上新、直播排期与平台能力升级，信息以简短条目呈现，便于快速浏览。</p>
+      </div>
+      <div class="news">
+        <article class="news-item">
+          <time datetime="2026-12-01">2026年12月1日</time>
+          <h3>《大河之上》第二季完成前期调研</h3>
+          <p>摄制组分三批走访黄河下游沿线村落，重点记录近年灌溉方式改变之后的农事节奏，预计明年春季开机。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-27">2026年11月27日</time>
+          <h3>大象TV直播信号完成一次全链路压测</h3>
+          <p>模拟节假日高并发场景，多路直播同时开播时加载时间与清晰度切换表现稳定，回看索引同步刷新。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-22">2026年11月22日</time>
+          <h3>《问政现场》增设群众提问预审环节</h3>
+          <p>提交的问题会先由栏目组核实要点，再由现场主持人追问，回答与办理进度在节目后统一公示。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-16">2026年11月16日</time>
+          <h3>大象TV体育频道上线青少年联赛专区</h3>
+          <p>专区按年龄组与赛程排列，支持赛后回看与数据查看，教练评价与球员访谈同步收录。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-09">2026年11月9日</time>
+          <h3>《博物馆之夜》推出考古现场特别篇</h3>
+          <p>镜头首次进入田野发掘区，记录清理土层、标记器物与夜间保护的全过程，配套设知识解析短片。</p>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-03">2026年11月3日</time>
+          <h3>大象TV文化纪实频道增加慢直播时段</h3>
+          <p>清晨与黄昏两个时段接入固定机位，把河岸与古城的自然光线变化连续呈现给观众。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 用户服务 CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">把大象TV放进你的日常观看清单</h2>
+          <p>订阅节目提醒，直播开始时你会收到一条简短通知；收藏的栏目会保留观看进度，换设备也能接着看。我们也欢迎你把身边的线索告诉我们，好的本地故事往往来自一次主动的留言。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="openSubmit">提交一条内容线索</button>
+          <button class="btn btn-ghost" id="openFeedback">反馈播放问题</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于观看大象TV的十个问答</h2>
+        <p>如果你在使用中遇到画面卡顿、回看缺失或找不到节目，先看看这里的解答，大部分问题都能自己解决。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>大象TV需要安装客户端才能观看吗？</summary>
+          <div class="ans">不需要。网页端可以直接进入直播与回看页面，注册账号后可以同步收藏与观看进度；如果你更习惯在电视大屏上观看，也可以使用投屏方式把页面投到电视。</div>
+        </details>
+        <details>
+          <summary>直播出现卡顿或缓冲，应该怎么处理？</summary>
+          <div class="ans">先确认网络是否稳定，切换一下清晰度档位再返回原档位，让播放器重新握手。如果多路直播都卡，建议检查路由器负载，或错开高峰时段观看回看版本。</div>
+        </details>
+        <details>
+          <summary>错过的大象TV节目能回看多久？</summary>
+          <div class="ans">自办栏目一般保留直播结束后数天至数周的回看窗口，纪录片与专题节目的回看期更长。遇到版权或技术调整，部分时段可能临时不可回看，届时会在节目页给出提示。</div>
+        </details>
+        <details>
+          <summary>为什么有的频道页面显示“信号调整中”？</summary>
+          <div class="ans">频道在例行的设备检修、信号切换或大型活动转播期间会短暂调整。调整通常发生在深夜,持续时间不长，页面会给出预计恢复时间。</div>
+        </details>
+        <details>
+          <summary>《问政现场》的群众问题怎么提交？</summary>
+          <div class="ans">可以通过本页的线目录入窗口提交，也可以在大象TV相关栏目页面留言。栏目组会核实问题要点、说明是否需要本人到场，并在节目后跟进办理反馈。</div>
+        </details>
+        <details>
+          <summary>大象TV纪录片有配套的文字资料吗？</summary>
+          <div class="ans">主要作品会同步发布知识解析与拍摄手记，把出土器物年代、工艺步骤与人物背景补齐。部分纪录片还提供方言字幕版本，方便不同语言习惯的观众观看。</div>
+        </details>
+        <details>
+          <summary>青少年体育联赛直播在什么时间集中播出？</summary>
+          <div class="ans">按赛季安排，通常集中在周末下午。赛程表在专区首页固定展示，临近开赛前会推送提醒，错过直播可以通过赛后回看补看完整场次。</div>
+        </details>
+        <details>
+          <summary>可以在大象TV节目里点播老栏目吗？</summary>
+          <div class="ans">平台上线的老栏目会按年份归档，节目页可按栏目名搜索。年代较久的素材受资料保存条件影响，部分期数可能缺少完整音轨或画面，页面会如实标注。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>关于大象TV</h3>
+        <p style="font-size:.88rem;margin:0;color:#a9bcd8">大象TV是河南广电的融媒视频品牌，覆盖直播、新闻、文化纪实与生活服务，坚持以清晰信号与扎实内容服务观众。</p>
+      </div>
+      <div>
+        <h3>频道入口</h3>
+        <ul>
+          <li><a href="#channels">大象TV综合频道</a></li>
+          <li><a href="#channels">大象TV新闻频道</a></li>
+          <li><a href="#channels">文化纪实频道</a></li>
+          <li><a href="#channels">体育频道</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul>
+          <li><a href="#programs">大象TV早间新闻</a></li>
+          <li><a href="#programs">纪录片《大河之上》</a></li>
+          <li><a href="#programs">《问政现场》</a></li>
+          <li><a href="#programs">《街上春秋》</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>帮助与联系</h3>
+        <ul>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">大象动态</a></li>
+          <li><a href="#top">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 大象TV · 中原视频融媒矩阵</span>
+      <span>本站为品牌展示页面，内容与排期以实际播出为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-tools">
+  <button id="toTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+  <button id="floatShare" aria-label="分享本页" title="分享">⤴</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- 投稿弹窗 -->
+<div class="modal" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal-box">
+    <h3 id="submitTitle">提交一条内容线索</h3>
+    <p style="font-size:.9rem;color:var(--muted)">写下你看到的场景、人物或事件，栏目组会在核实后决定是否跟进。</p>
+    <form id="submitForm">
+      <label for="sName">你的称呼</label>
+      <input id="sName" type="text" placeholder="例如：郑州市民王先生" required>
+      <label for="sType">线索类型</label>
+      <select id="sType">
+        <option value="新闻现场">新闻现场</option>
+        <option value="文化人物">文化人物</option>
+        <option value="生活故事">生活故事</option>
+        <option value="体育赛事">体育赛事</option>
+      </select>
+      <label for="sDetail">线索描述</label>
+      <textarea id="sDetail" rows="4" placeholder="时间、地点与大致情况，越具体越好" required></textarea>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-light" data-close="submitModal">取消</button>
+        <button type="submit" class="btn btn-solid">提交线索</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- 反馈弹窗 -->
+<div class="modal" id="feedbackModal" role="dialog" aria-modal="true" aria-labelledby="fbTitle">
+  <div class="modal-box">
+    <h3 id="fbTitle">反馈播放问题</h3>
+    <p style="font-size:.9rem;color:var(--muted)">描述你遇到的卡顿、黑屏或声音异常，我们会在工作日内处理。</p>
+    <form id="feedbackForm">
+      <label for="fbChannel">出现问题的频道</label>
+      <select id="fbChannel">
+        <option>大象TV综合频道</option>
+        <option>大象TV新闻频道</option>
+        <option>文化纪实频道</option>
+        <option>体育频道</option>
+      </select>
+      <label for="fbDetail">问题描述</label>
+      <textarea id="fbDetail" rows="4" placeholder="例如：晚上八点后画面反复缓冲" required></textarea>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-light" data-close="feedbackModal">取消</button>
+        <button type="submit" class="btn btn-solid">发送反馈</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var navLinks = document.getElementById('navLinks');
+  menuBtn.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navAnchors = Array.prototype.slice.call(navLinks.querySelectorAll('a'));
+  function highlightNav(){
+    var pos = window.scrollY + 120, current = navAnchors[0];
+    navAnchors.forEach(function(a){
+      var id = a.getAttribute('href').slice(1);
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = a;
+    });
+    navAnchors.forEach(function(a){ a.removeAttribute('aria-current'); });
+    current.setAttribute('aria-current','true');
+  }
+  window.addEventListener('scroll', highlightNav, {passive:true});
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var numEl = btn.querySelector('.num');
+      var base = parseInt(btn.dataset.like, 10);
+      numEl.textContent = liked ? base + 1 : base;
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var grid = document.getElementById('programGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.card'));
+  var filterBtns = Array.prototype.slice.call(document.querySelectorAll('.filter-btn'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = (activeFilter === 'all' || card.dataset.cat === activeFilter);
+      var text = (card.textContent + ' ' + (card.dataset.keywords || '')).toLowerCase();
+      var qOk = (q === '' || text.indexOf(q) !== -1);
+      var show = catOk && qOk;
+      card.hidden = !show;
+      if(show) visible++;
+    });
+    emptyNote.hidden = visible > 0;
+  }
+
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      activeFilter = btn.dataset.filter;
+      applyFilter();
+    });
+  });
+
+  searchInput.addEventListener('input', function(){
+    applyFilter();
+    if(searchInput.value.trim() !== '' && !document.getElementById('programs').matches(':target')){
+      // 不强制跳转，仅过滤当前可见列表
+    }
+  });
+
+  /* 常见问题折叠已由 details 原生实现，此处保证单项互斥 */
+  document.querySelectorAll('.faq details').forEach(function(d){
+    d.addEventListener('toggle', function(){
+      if(d.open){
+        document.querySelectorAll('.faq details').forEach(function(o){
+          if(o !== d) o.open = false;
+        });
+      }
+    });
+  });
+
+  /* 复制链接 */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('本页链接已复制到剪贴板');
+      }, function(){
+        fallbackCopy(url);
+      });
+    } else {
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position='fixed';
+    ta.style.opacity='0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{
+      document.execCommand('copy');
+      showToast('本页链接已复制到剪贴板');
+    }catch(e){
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('copyLinkBtn').addEventListener('click', copyLink);
+
+  /* 分享提示 */
+  document.getElementById('floatShare').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'大象TV', text:'大象TV高清直播与节目矩阵', url: window.location.href})
+        .catch(function(){ /* 用户取消不提示 */ });
+    } else {
+      copyLink();
+      showToast('已复制链接，可粘贴分享给朋友');
+    }
+  });
+
+  /* 弹窗控制 */
+  function openModal(id){
+    var m = document.getElementById(id);
+    m.classList.add('show');
+    var focusable = m.querySelector('input, textarea, select, button');
+    if(focusable) setTimeout(function(){ focusable.focus(); }, 60);
+  }
+  function closeModal(id){
+    document.getElementById(id).classList.remove('show');
+  }
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('openFeedback').addEventListener('click', function(){ openModal('feedbackModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(b){
+    b.addEventListener('click', function(){ closeModal(b.dataset.close); });
+  });
+  document.querySelectorAll('.modal').forEach(function(m){
+    m.addEventListener('click', function(e){
+      if(e.target === m) m.classList.remove('show');
+    });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      document.querySelectorAll('.modal.show').forEach(function(m){ m.classList.remove('show'); });
+    }
+  });
+
+  /* 表单提交 */
+  document.getElementById('submitForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal('submitModal');
+    showToast('线索已提交，栏目组会尽快核实');
+    this.reset();
+  });
+  document.getElementById('feedbackForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    closeModal('feedbackModal');
+    showToast('反馈已收到，感谢你的耐心');
+    this.reset();
+  });
+
+  /* FAQ 跳转 */
+  document.getElementById('faqJump').addEventListener('click', function(){
+    document.getElementById('faq').scrollIntoView({behavior:'smooth'});
+  });
+
+  /* 搜索框回车定位到节目区 */
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      applyFilter();
+      document.getElementById('programs').scrollIntoView({behavior:'smooth'});
+    }
+  });
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
